@@ -2,7 +2,7 @@
   <table>
     <tr>
       <td align="center">
-        <img src="https://github.com/user-attachments/assets/c357affb-7323-4b90-b87c-6326b76f78ac" alt="Персонаж" width="300" />
+<img width="736" height="736" alt="Без названия133_20261225204847" src="https://github.com/user-attachments/assets/347c0d33-9ef4-41dd-8184-dcf1b57f0979" />
       </td>
       <td align="left" valign="top">
         <p style="color: #d9ccd2; font-size: 16px; line-height: 1.6;">
@@ -18,9 +18,11 @@
         </p>
         <p style="text-align: center; color: #d9ccd2; margin-top: 15px;">
           <a href="https://magniumer.atabook.org/" style="color: #d9ccd2; text-decoration: underline;">ata</a>
+          (꒪▿꒪)<img width="129" height="129" alt="Без названия136_20261225205600" src="https://github.com/user-attachments/assets/886cb4c8-ae0e-4c24-b2bf-f332d6bb553d" />
+
         </p>
       </td>
     </tr>
   </table>
 </div>
-<img width="129" height="129" alt="Без названия28_20260902210945" src="https://github.com/user-attachments/assets/f05f2b49-54be-4f59-8622-5c4c7c59b86f" />
+
