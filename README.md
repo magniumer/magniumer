@@ -19,10 +19,6 @@
         <p style="text-align: center; color: #d9ccd2; margin-top: 15px;">
           <a href="https://magniumer.atabook.org/" style="color: #d9ccd2; text-decoration: underline;">ata</a>
           (꒪▿꒪)<img width="129" height="129" alt="Без названия136_20261225205600" src="https://github.com/user-attachments/assets/886cb4c8-ae0e-4c24-b2bf-f332d6bb553d" />
-
-        </p>
-      </td>
-    </tr>
   </table>
 </div>
 
